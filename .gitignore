@@ -1,1 +1,15 @@
 Vistra Software Engineer Coding Assignment.pdf
+
+# dependencies
+node_modules
+**/node_modules
+
+# build output
+dist
+**/dist
+.next
+**/.next
+
+# env files
+.env
+**/.env
