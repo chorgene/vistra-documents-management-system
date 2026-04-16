@@ -62,3 +62,6 @@ Open [http://localhost:3000/documents](http://localhost:3000/documents).
 | GET | `/items` | List all documents and folders |
 | POST | `/items` | Create a file or folder record |
 | DELETE | `/items/:id` | Delete an item |
+
+<img width="1240" height="888" alt="image" src="https://github.com/user-attachments/assets/eea74c9b-9f72-42f5-b781-d4e4faf1ca8d" />
+
